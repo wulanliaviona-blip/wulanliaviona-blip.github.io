@@ -1,6 +1,6 @@
 (function(){
 var CAP={'dm slayer':'Demon Slayer','denji':'Denji (Chainsaw Man)','haikyuu':'Haikyuu!!','aot':'Attack on Titan','spyx':'Spy x Family'};
-var EX=['pp github.1.jpeg','banner.jpeg'];
+var EX=['pp github.1.jpeg','pp github.3.jpeg','banner.jpeg'];
 var FALL=['dm slayer.jpeg','denji.jpeg','haikyuu.jpeg','aot.jpeg','spyx.jpeg'];
 var d=document,st=d.createElement('style');
 st.textContent='.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}.gal figure{margin:0;border:1px solid #5d7292;background:rgba(47,123,255,.1);padding:10px;cursor:zoom-in;transition:transform .3s,box-shadow .3s}.gal figure:hover{transform:translateY(-6px) rotate(-1deg);box-shadow:0 0 30px rgba(47,123,255,.5)}.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#06102e}.gal figcaption{padding:8px 2px 0;font:600 13px "JetBrains Mono",monospace;color:#9fd0ff}#lb{position:fixed;inset:0;z-index:50;background:rgba(5,13,36,.92);display:none;place-items:center;cursor:zoom-out}#lb.on{display:grid}#lb img{max-width:92vw;max-height:88vh;box-shadow:0 0 60px rgba(47,123,255,.5)}';
