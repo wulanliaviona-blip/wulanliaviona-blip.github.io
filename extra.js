@@ -1,6 +1,6 @@
 (function(){
 var d=document;
-var P='pp%20github.1.jpeg',im=new Image();
+var P='pp%20github.3.jpeg',im=new Image();
 im.onload=function(){var p=d.getElementById('photo');if(p){p.style.backgroundImage='url('+P+')';p.innerHTML=''}};im.src=P;
 var st=d.createElement('style');
 st.textContent='#boot{position:fixed;inset:0;z-index:99;background:#050d24;display:grid;place-items:center;transition:opacity .6s}#boot pre{font:600 15px/1.8 "JetBrains Mono",monospace;color:#9fd0ff;margin:0;padding:0 24px;white-space:pre-wrap}#boot.off{opacity:0;pointer-events:none}'+
