@@ -9,7 +9,7 @@ d.head.appendChild(st);
 var sec=d.createElement('section');sec.id='galeri';
 sec.innerHTML='<h2>Galeri</h2>'+
 '<h3 class="sub">Anime dengan karakter cakep-cakep.</h3><p class="cols">ini dia anime dengan karakter cakep-cakep! menurut saya, walaupun gitu aku bukan wibu,aku cuma obses sama karakter-karakternya. jangan tanya soal episode ga pernah tamat soalnya,keburu husbuin doang.</p><div class="gal" id="gal-fav"></div>'+
-'<h3 class="sub">Riwayat gambar</h3><p class="cols">ini gambaran tangan sendiri, terinspirasi dari karakter anime yang ku tonton,sekilas emang biasa aja,tapi pas masih di gambar,yaudah biasa juga.tapi dari hobi yang satu ini aku jadi punya pengalaman,bisa bantu orang-orang yang butuh di gambarkan,sederhananya si joki ya,percaya atau engga gambar tu rasanya aasikk banget.</p><div class="gal" id="gal-mine"></div>';
+'<h3 class="sub">Riwayat gambar</h3><p class="cols">ini gambaran tangan sendiri, terinspirasi dari karakter anime yang ku tonton,sekilas emang biasa aja,tapi pas masih di gambar,yaudah biasa juga.tapi dari hobi yang satu ini aku jadi punya pengalaman,bisa bantu orang-orang yang butuh di gambarkan,sederhananya si joki ya,percaya atau engga gambar tu rasanya aasikk banget.tapi dah setahun ini gapernah gambar lagi gatau kenapa,mungkin aku dah dewasa.</p><div class="gal" id="gal-mine"></div>';
 (d.getElementById('game')||d.getElementById('contact')).before(sec);
 var nv=d.querySelector('nav a[href="#game"]')||d.querySelector('nav a[href="#contact"]');
 if(nv){var a=d.createElement('a');a.href='#galeri';a.textContent='Galeri';nv.before(a)}
