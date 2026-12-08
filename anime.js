@@ -8,7 +8,7 @@ st.textContent='.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(
 d.head.appendChild(st);
 var sec=d.createElement('section');sec.id='galeri';
 sec.innerHTML='<h2>Galeri</h2>'+
-'<h3 class="sub">Anime dengan karakter cakep-cakep.</h3><p class="cols">Karakternya cakep-cakep!</p><div class="gal" id="gal-fav"></div>'+
+'<h3 class="sub">Anime dengan karakter cakep-cakep.</h3><p class="cols">Karakternya cakep-cakep! walaupun gitu aku bukan wibu,aku cuma obses sama karakter-karakternya. jangan tanya soal episode ga pernah tamat soalnya,keburu husbuin doang.</p><div class="gal" id="gal-fav"></div>'+
 '<h3 class="sub">Riwayat gambar</h3><p class="cols">Hasil gambarku sendiri.</p><div class="gal" id="gal-mine"></div>';
 (d.getElementById('game')||d.getElementById('contact')).before(sec);
 var nv=d.querySelector('nav a[href="#game"]')||d.querySelector('nav a[href="#contact"]');
