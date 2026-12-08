@@ -8,8 +8,8 @@ st.textContent='.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(
 d.head.appendChild(st);
 var sec=d.createElement('section');sec.id='galeri';
 sec.innerHTML='<h2>Galeri</h2>'+
-'<h3 class="sub">Anime Favorit 😍</h3><p class="cols">Karakternya cakep-cakep!</p><div class="gal" id="gal-fav"></div>'+
-'<h3 class="sub">Gambarku ✏️</h3><p class="cols">Hasil gambarku sendiri.</p><div class="gal" id="gal-mine"></div>';
+'<h3 class="sub">Anime dengan karakter cakep-cakep.</h3><p class="cols">Karakternya cakep-cakep!</p><div class="gal" id="gal-fav"></div>'+
+'<h3 class="sub">Riwayat gambar</h3><p class="cols">Hasil gambarku sendiri.</p><div class="gal" id="gal-mine"></div>';
 (d.getElementById('game')||d.getElementById('contact')).before(sec);
 var nv=d.querySelector('nav a[href="#game"]')||d.querySelector('nav a[href="#contact"]');
 if(nv){var a=d.createElement('a');a.href='#galeri';a.textContent='Galeri';nv.before(a)}
