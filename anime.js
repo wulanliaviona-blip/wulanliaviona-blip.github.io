@@ -8,7 +8,7 @@ var d=document,st=d.createElement('style');
 st.textContent='.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}.gal figure{margin:0;border:1px solid #5d7292;background:rgba(47,123,255,.1);padding:10px;cursor:zoom-in;transition:transform .3s,box-shadow .3s}.gal figure:hover{transform:translateY(-6px) rotate(-1deg);box-shadow:0 0 30px rgba(47,123,255,.5)}.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#06102e}.gal figcaption{padding:8px 2px 0;font:600 13px "JetBrains Mono",monospace;color:#9fd0ff}#lb{position:fixed;inset:0;z-index:50;background:rgba(5,13,36,.92);display:none;place-items:center;cursor:zoom-out}#lb.on{display:grid}#lb img{max-width:92vw;max-height:88vh;box-shadow:0 0 60px rgba(47,123,255,.5)}';
 d.head.appendChild(st);
 var sec=d.createElement('section');sec.id='galeri';
-sec.innerHTML='<h2>Galeri</h2><p class="cols">Hasil gambarku sendiri ✏️</p><div class="gal" id="gal"></div>';
+sec.innerHTML='<h2>Galeri</h2><p class="cols">"Menggambar anime adalah hobiku sejak Kecil. Lewat setiap karya di galeri ini, aku belajar banyak hal baru, mulai dari mengatur proporsi wajah, memilih warna, sampai membuat arsiran yang rapi. Tidak semuanya sempurna, tapi dari tiap gambar aku mengumpulkan pengalaman dan terus berusaha berkembang dari waktu ke waktu."</p><div class="gal" id="gal"></div>';
 (d.getElementById('game')||d.getElementById('contact')).before(sec);
 var nv=d.querySelector('nav a[href="#game"]')||d.querySelector('nav a[href="#contact"]');
 if(nv){var a=d.createElement('a');a.href='#galeri';a.textContent='Galeri';nv.before(a)}
